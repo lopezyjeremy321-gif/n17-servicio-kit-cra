@@ -13,3 +13,16 @@
 | 2026-12-02 | Artículo solo en inglés (el prompt lo pide en EN); la página ES enlaza indicando «en inglés». | Alcance del prompt. |
 | 2026-12-02 | Fuentes: Anybody 800 y Commissioner (OFL-1.1), Spline Sans Mono compartida con PP14. | No están en la lista de ya usadas. |
 | 2026-12-02 | Revisión de textos y borradores: Claude (delegado por Jeremy en el chat, 2026-12-02). | Permiso de revisiones delegadas. |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- Los dos kits entregan `kit-cra-premium-20261202.zip` desde Creem al pagar; el Team añade una nota para reservar la llamada de 30 min.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| CRA readiness kit · Starter | US$199 | https://www.creem.io/payment/prod_2F6BJ2g55dEMsDUxiuyrdr |
+| CRA readiness kit · Team | US$499 | https://www.creem.io/payment/prod_54ezsShWMKR3dpzM6lDiNM |
+
