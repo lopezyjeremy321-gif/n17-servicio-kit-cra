@@ -1,0 +1,213 @@
+{
+ "fecha": "2026-12-02",
+ "herramienta": {
+  "es dispositivo_en_mercado_sin_nada": {
+   "pagina": {
+    "veredicto": "Probablemente le aplica el CRA",
+    "prioridades": [
+     "Proceso de reporte ya: aplica también a lo que ya vende (responsable, suplente, borradores 24/72 h, un simulacro).",
+     "Una puerta de entrada: security.txt y política de divulgación coordinada.",
+     "Un SBOM firmado en cada versión, para saber qué versiones están afectadas.",
+     "Pasar las versiones a CI para que SBOM, escaneo y firma sean automáticos.",
+     "Con un abogado: clasificación (por defecto, importante, crítico) antes de dic 2027.",
+     "Periodo de soporte, evaluación de riesgos y documentación técnica para dic 2027."
+    ],
+    "oferta": "El proyecto de implantación (desde US$2.000): lo monto en su CI y hacemos un simulacro."
+   },
+   "python": {
+    "veredicto": "probable",
+    "motivos": [
+     "producto_digital_ue"
+    ],
+    "prioridades": [
+     "reporte_ya",
+     "contacto_cvd",
+     "sbom",
+     "ci",
+     "clasificacion_abogado",
+     "soporte_y_documentacion"
+    ],
+    "dias_reporte": 82,
+    "dias_general": 374,
+    "oferta": "proyecto"
+   },
+   "igual": true
+  },
+  "es saas_independiente": {
+   "pagina": {
+    "veredicto": "Dudoso: consúltelo con un abogado",
+    "prioridades": [
+     "Pregunte a un abogado si el CRA aplica a su caso y cómo."
+    ],
+    "oferta": "El kit (US$199–499): plantillas y workflows que monta usted."
+   },
+   "python": {
+    "veredicto": "abogado",
+    "motivos": [
+     "saas_independiente"
+    ],
+    "prioridades": [
+     "consulta_abogado"
+    ],
+    "dias_reporte": 82,
+    "dias_general": 374,
+    "oferta": "kit"
+   },
+   "igual": true
+  },
+  "es app_nueva_con_ci": {
+   "pagina": {
+    "veredicto": "Probablemente le aplica el CRA",
+    "prioridades": [
+     "Una puerta de entrada: security.txt y política de divulgación coordinada.",
+     "Tener el proceso de reporte listo antes de la primera versión en la UE.",
+     "Con un abogado: clasificación (por defecto, importante, crítico) antes de dic 2027.",
+     "Periodo de soporte, evaluación de riesgos y documentación técnica para dic 2027."
+    ],
+    "oferta": "El kit (US$199–499): plantillas y workflows que monta usted."
+   },
+   "python": {
+    "veredicto": "probable",
+    "motivos": [
+     "producto_digital_ue"
+    ],
+    "prioridades": [
+     "contacto_cvd",
+     "reporte_antes_de_lanzar",
+     "clasificacion_abogado",
+     "soporte_y_documentacion"
+    ],
+    "dias_reporte": 82,
+    "dias_general": 374,
+    "oferta": "kit"
+   },
+   "igual": true
+  },
+  "en dispositivo_en_mercado_sin_nada": {
+   "pagina": {
+    "veredicto": "The CRA probably applies",
+    "prioridades": [
+     "Reporting process now: it already applies to products on the market (owner, deputy, 24/72 h drafts, a drill).",
+     "A front door: security.txt and a coordinated disclosure policy.",
+     "A signed SBOM for every release, so you know which versions are affected.",
+     "Move releases into CI so SBOM, scan and signing happen automatically.",
+     "With a lawyer: classification (default, important, critical) before Dec 2027.",
+     "Support period, risk assessment and technical documentation for Dec 2027."
+    ],
+    "oferta": "The implementation project (from US$2,000): I set it up in your CI and run a drill."
+   },
+   "python": {
+    "veredicto": "probable",
+    "motivos": [
+     "producto_digital_ue"
+    ],
+    "prioridades": [
+     "reporte_ya",
+     "contacto_cvd",
+     "sbom",
+     "ci",
+     "clasificacion_abogado",
+     "soporte_y_documentacion"
+    ],
+    "dias_reporte": 82,
+    "dias_general": 374,
+    "oferta": "proyecto"
+   },
+   "igual": true
+  },
+  "en saas_independiente": {
+   "pagina": {
+    "veredicto": "Unclear: check with a lawyer",
+    "prioridades": [
+     "Ask a lawyer whether and how the CRA applies to your case."
+    ],
+    "oferta": "The kit (US$199–499): templates and workflows you set up yourself."
+   },
+   "python": {
+    "veredicto": "abogado",
+    "motivos": [
+     "saas_independiente"
+    ],
+    "prioridades": [
+     "consulta_abogado"
+    ],
+    "dias_reporte": 82,
+    "dias_general": 374,
+    "oferta": "kit"
+   },
+   "igual": true
+  },
+  "en app_nueva_con_ci": {
+   "pagina": {
+    "veredicto": "The CRA probably applies",
+    "prioridades": [
+     "A front door: security.txt and a coordinated disclosure policy.",
+     "Have the reporting process ready before the first EU release.",
+     "With a lawyer: classification (default, important, critical) before Dec 2027.",
+     "Support period, risk assessment and technical documentation for Dec 2027."
+    ],
+    "oferta": "The kit (US$199–499): templates and workflows you set up yourself."
+   },
+   "python": {
+    "veredicto": "probable",
+    "motivos": [
+     "producto_digital_ue"
+    ],
+    "prioridades": [
+     "contacto_cvd",
+     "reporte_antes_de_lanzar",
+     "clasificacion_abogado",
+     "soporte_y_documentacion"
+    ],
+    "dias_reporte": 82,
+    "dias_general": 374,
+    "oferta": "kit"
+   },
+   "igual": true
+  }
+ },
+ "calendario": {
+  "svg": 1,
+  "hitos": 3
+ },
+ "articulo": {
+  "titulo": "CRA reporting in 24/72 hours for a 5-person dev team",
+  "secciones": 4,
+  "enlace_pp14": 1
+ },
+ "archivos": {
+  "/docs/CONTRATO.md": true,
+  "/docs/CREEM-PRODUCTO.md": true,
+  "/docs/kit-premium/GUIA-PASO-A-PASO.md": true,
+  "/docs/kit-premium/REGISTRO-VULNERABILIDADES.csv": true
+ },
+ "axe": {
+  "/cra-readiness/ light": [],
+  "/es/cra/ light": [],
+  "/blog/cra-reporting-24-72-hours/ light": [],
+  "/cra-readiness/ dark": [],
+  "/es/cra/ dark": [],
+  "/blog/cra-reporting-24-72-hours/ dark": []
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 6,
+ "errores_js": [],
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 8,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "herramienta_igual_que_python_en_6_usos": true,
+  "perfil_en_mercado_prioriza_reporte": true,
+  "saas_independiente_manda_a_abogado": true,
+  "calendario_en_cabecera": true,
+  "articulo_en_con_enlace_a_pp14": true,
+  "documentos_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

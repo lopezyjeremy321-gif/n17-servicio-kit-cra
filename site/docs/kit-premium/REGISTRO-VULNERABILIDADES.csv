@@ -1,0 +1,2 @@
+id,alias,componente,version_componente,gravedad,versiones_producto_afectadas,vex_estado,justificacion_vex,explotacion_activa,reloj_inicio_utc,alerta_24h_enviada,notificacion_72h_enviada,correccion_version,correccion_fecha_utc,informe_final_enviado,responsable,notas
+GHSA-8q59-q68h-6hv4,CVE-2020-14343,pyyaml,5.3.1,Critical,1.1.0,affected,,simulacro,2026-11-12T09:00Z,no (simulacro),no (simulacro),1.2.0,2026-11-20T10:00Z,no (simulacro),(demo),fila de ejemplo del simulacro PP14
