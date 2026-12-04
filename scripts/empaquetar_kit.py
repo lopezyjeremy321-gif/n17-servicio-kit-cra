@@ -15,8 +15,16 @@ DEL_KIT = ["kitcra/__init__.py", "kitcra/plazos.py", "kitcra/securitytxt.py", "k
            "docs/RUNBOOK-REPORTE.md", "docs/RUNBOOK-REPORTING.en.md", "web/plazos.js", "LICENSE"]
 
 
+def _src(f: str) -> Path:
+    """Origen de cada archivo. PP14 movió su workflow de docs/ci/ a .github/workflows/ (commit 0ab1f7f); en el zip sigue en docs/ci/."""
+    p = PP14 / f
+    if not p.exists() and f == "docs/ci/release-cra.yml":
+        p = PP14 / ".github" / "workflows" / "release-cra.yml"
+    return p
+
+
 def empaquetar() -> Path:
-    faltan = [f for f in DEL_KIT if not (PP14 / f).exists()]
+    faltan = [f for f in DEL_KIT if not _src(f).exists()]
     if faltan:
         raise SystemExit(f"Falta pp14-kit-cra al lado o estos archivos: {faltan}")
     dist = ROOT / "dist"
@@ -24,7 +32,7 @@ def empaquetar() -> Path:
     salida = dist / f"kit-cra-premium-{date.today():%Y%m%d}.zip"
     with zipfile.ZipFile(salida, "w", zipfile.ZIP_DEFLATED) as z:
         for f in DEL_KIT:
-            z.write(PP14 / f, f"kit-cra/{f}")
+            z.write(_src(f), f"kit-cra/{f}")
         for f in sorted((ROOT / "negocio" / "kit-premium").iterdir()):
             z.write(f, f"kit-cra/premium/{f.name}")
         z.writestr("kit-cra/LEAME.txt", "CRA Readiness Kit. Start with premium/GUIA-PASO-A-PASO.md. "

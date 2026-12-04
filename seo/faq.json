@@ -1,0 +1,54 @@
+{
+  "/": [
+    {
+      "q": "How much does a CRA readiness kit cost for a small software or IoT team?",
+      "a": "The Starter kit is US$199 and the Team kit is US$499. Implementation in your own CI starts at US$2,000 and runs US$2,000–6,000 depending on the number of products; these are opening prices, to be validated with the first clients."
+    },
+    {
+      "q": "What is the difference between the US$199 Starter kit and the US$499 Team kit?",
+      "a": "Starter includes the GitHub Actions workflow for SBOM, scanning and keyless signing, a security.txt generator, a CVD policy in English and Spanish, reporting drafts and a step-by-step guide. Team adds advisory, support-period and register templates, a recorded drill walkthrough and one 30-minute review call."
+    },
+    {
+      "q": "Which Cyber Resilience Act decisions does the kit leave to me and my lawyer?",
+      "a": "Whether the CRA applies to your product, its classification (default, important or critical), the risk assessment and support period, and conformity assessment, EU declaration and CE marking. The orientation tool on the page is not legal advice."
+    },
+    {
+      "q": "Will you send our 24-hour early warning to ENISA or a CSIRT for us?",
+      "a": "No. The kit gives you a 24/72-hour reporting runbook, drafts and a drill, but nothing is sent to ENISA or a CSIRT on your behalf."
+    },
+    {
+      "q": "What does the CRA implementation package include beyond the kit?",
+      "a": "It is set up in your CI by pull request, your security.txt and CVD policy go live, your team runs a reporting drill, and the vulnerability register and VEX are started. It costs from US$2,000, in a US$2,000–6,000 range by number of products."
+    },
+    {
+      "q": "Can you help a German- or French-speaking team prepare for the CRA?",
+      "a": "No. The service is only for teams that work in English or Spanish; working in German or French is on the list of things I don't do."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿Cuánto cuesta el kit de preparación para el CRA para un equipo pequeño de software o IoT?",
+      "a": "El kit Inicial cuesta US$199 y el kit Equipo, US$499. La implantación en su CI parte de US$2.000 y va de US$2.000 a 6.000 según el número de productos; son precios de apertura, a validar con los primeros clientes."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el kit Inicial de US$199 y el kit Equipo de US$499?",
+      "a": "El Inicial trae el workflow de GitHub Actions para SBOM, escaneo y firma sin claves, el generador de security.txt, la política CVD en español e inglés, borradores de reporte y una guía paso a paso. El Equipo suma plantillas de aviso, soporte y registro, un simulacro grabado y una llamada de revisión de 30 minutos."
+    },
+    {
+      "q": "¿Qué decisiones del Reglamento de Ciberresiliencia quedan para mí y mi abogado y no las cubre el kit?",
+      "a": "Si el CRA aplica a su producto, su clasificación (por defecto, importante o crítico), la evaluación de riesgos y el periodo de soporte, y la evaluación de conformidad, la declaración UE y el marcado CE. La herramienta de orientación de la página no es asesoría legal."
+    },
+    {
+      "q": "¿Envía usted nuestra alerta temprana de 24 horas a ENISA o a un CSIRT?",
+      "a": "No. El kit le da un runbook de reporte 24/72 h, borradores y un simulacro, pero no envío nada a ENISA ni a un CSIRT en su nombre."
+    },
+    {
+      "q": "¿Qué incluye la implantación del CRA además del kit?",
+      "a": "Se monta en su CI por pull request, se publican su security.txt y su política CVD, se hace un simulacro de reporte con su equipo y se inician el registro y el VEX. Cuesta desde US$2.000, entre US$2.000 y 6.000 según el número de productos."
+    },
+    {
+      "q": "¿Puede ayudar a un equipo que trabaja en alemán o francés a prepararse para el CRA?",
+      "a": "No. El servicio es solo para equipos que trabajan en español o inglés; trabajar en alemán o francés está entre lo que no hago."
+    }
+  ]
+}
