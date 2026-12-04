@@ -284,7 +284,7 @@
     },
     {
       "q": "¿Qué es un documento VEX y por qué llevarlo junto al registro de vulnerabilidades?",
-      "a": "VEX indica si cada vulnerabilidad conocida afecta de verdad a su producto, por ejemplo no afectado, afectado, corregido o en investigación. Muestra a clientes y al propio equipo el estado honesto de cada hallazgo."
+      "a": "VEX indica si cada vulnerabilidad conocida afecta en la práctica a su producto, por ejemplo no afectado, afectado, corregido o en investigación. Muestra a clientes y al propio equipo el estado honesto de cada hallazgo."
     },
     {
       "q": "¿Qué es security.txt y el kit comprueba que el nuestro es válido?",

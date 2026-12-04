@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-04",
  "herramienta": {
   "es dispositivo_en_mercado_sin_nada": {
    "pagina": {
@@ -27,8 +27,8 @@
      "clasificacion_abogado",
      "soporte_y_documentacion"
     ],
-    "dias_reporte": 82,
-    "dias_general": 374,
+    "dias_reporte": 84,
+    "dias_general": 372,
     "oferta": "proyecto"
    },
    "igual": true
@@ -49,8 +49,8 @@
     "prioridades": [
      "consulta_abogado"
     ],
-    "dias_reporte": 82,
-    "dias_general": 374,
+    "dias_reporte": 84,
+    "dias_general": 372,
     "oferta": "kit"
    },
    "igual": true
@@ -77,8 +77,8 @@
      "clasificacion_abogado",
      "soporte_y_documentacion"
     ],
-    "dias_reporte": 82,
-    "dias_general": 374,
+    "dias_reporte": 84,
+    "dias_general": 372,
     "oferta": "kit"
    },
    "igual": true
@@ -109,8 +109,8 @@
      "clasificacion_abogado",
      "soporte_y_documentacion"
     ],
-    "dias_reporte": 82,
-    "dias_general": 374,
+    "dias_reporte": 84,
+    "dias_general": 372,
     "oferta": "proyecto"
    },
    "igual": true
@@ -131,8 +131,8 @@
     "prioridades": [
      "consulta_abogado"
     ],
-    "dias_reporte": 82,
-    "dias_general": 374,
+    "dias_reporte": 84,
+    "dias_general": 372,
     "oferta": "kit"
    },
    "igual": true
@@ -159,8 +159,8 @@
      "clasificacion_abogado",
      "soporte_y_documentacion"
     ],
-    "dias_reporte": 82,
-    "dias_general": 374,
+    "dias_reporte": 84,
+    "dias_general": 372,
     "oferta": "kit"
    },
    "igual": true
@@ -191,7 +191,11 @@
  },
  "axe_violaciones_total": 0,
  "paginas_x_modos": 6,
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)",
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "movil_sin_scroll_horizontal": true,
  "pruebas": {
   "ejecutadas": 8,
@@ -207,7 +211,7 @@
   "documentos_servidos": true,
   "axe_0": true,
   "movil_ok": true,
-  "sin_errores_js": true,
+  "sin_errores_js": false,
   "pruebas_ok": true
  }
 }

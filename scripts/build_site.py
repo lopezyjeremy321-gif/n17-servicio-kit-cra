@@ -32,11 +32,11 @@ DOCS = [("CONTRATO.md", "Project contract (draft)", "Contrato del proyecto (borr
         ("kit-premium/PERIODO-SOPORTE.md", "Kit: support period statement", "Kit: declaración de periodo de soporte"), ("kit-premium/REGISTRO-VULNERABILIDADES.csv", "Kit: vulnerability register (CSV)", "Kit: registro de vulnerabilidades (CSV)")]
 
 T = {
-    "en": {"path": "/cra-readiness/", "other": "/es/cra/", "ol": "Español", "title": "Cyber Resilience Act readiness for small software and IoT manufacturers",
-           "desc": "Does the EU Cyber Resilience Act apply to your product, and what comes first? A free orientation tool, a US$199–499 kit and fixed-price implementation: signed SBOMs, scanning, CVD, security.txt and a 24/72-hour reporting drill. Not legal advice.",
+    "en": {"path": "/cra-readiness/", "other": "/es/cra/", "ol": "Español", "title": "CRA readiness kit for software and IoT makers | Jeiperd",
+           "desc": "EU Cyber Resilience Act readiness for small software and IoT makers: free applicability check, US$199–499 kit, fixed-price setup. Check if it applies.",
            "skip": "Skip to content", "tag": "N17 · CRA readiness", "reg": "Regulation (EU) 2024/2847",
-           "h1": "CRA reporting is already live. The rest is preparation.",
-           "hero": "Since 11 September 2026, manufacturers selling in the EU must report actively exploited vulnerabilities within 24 and 72 hours, also for products already on the market. Everything else applies from 11 December 2027. I help small software and IoT teams that work in English or Spanish get ready, calmly, release by release.",
+           "h1": "Cyber Resilience Act (CRA) readiness kit for small software and IoT makers",
+           "hero": "CRA reporting is already live; the rest is preparation. Under Regulation (EU) 2024/2847, since 11 September 2026, manufacturers selling in the EU must report actively exploited vulnerabilities within 24 and 72 hours, also for products already on the market. Everything else applies from 11 December 2027. I help small software and IoT teams that work in English or Spanish get ready, calmly, release by release.",
            "cta": "Does it apply to you?", "cta2": "Book 15 minutes",
            "cal_h": "Where we are", "hoy": "As of", "hitos": [("10 Dec 2024", "in force"), ("11 Sep 2026", "reporting"), ("11 Dec 2027", "everything else")],
            "cal_txt": "Reporting has applied for {r} days · {g} days until general application",
@@ -73,15 +73,15 @@ T = {
            "proof_h": "Proof: the open kit, tested", "proof_l": "See the PP14 case study",
            "lim_h": "What I don't do", "lim": ["Legal advice, product classification or conformity assessment", "Say that your product complies", "Send anything to ENISA or a CSIRT on your behalf", "Work in German or French"],
            "docs_h": "Documents", "blog_l": "Article: CRA reporting in 24/72 hours for a 5-person dev team",
-           "faq_h": "Questions", "faq": [("We are a 4-person team. Is this really for us?", "Yes: the CRA has no size exemption for reporting. According to the Commission summary, micro and small enterprises cannot be fined for missing the 24-hour early warning, but the other deadlines apply."),
+           "faq_h": "Questions", "faq": [("We are a 4-person team. Does this apply to us?", "Yes: the CRA has no size exemption for reporting. According to the Commission summary, micro and small enterprises cannot be fined for missing the 24-hour early warning, but the other deadlines apply."),
                                         ("We only make a SaaS.", "Standalone SaaS is generally not a product with digital elements. If your cloud is the backend a device or app needs, it can be in scope as remote data processing. Check with a lawyer."),
                                         ("Do you need access to our code?", "For the project, read access to the repository and the right to open pull requests. No production access, ever.")],
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "volver": "Back to CRA readiness"},
-    "es": {"path": "/es/cra/", "other": "/cra-readiness/", "ol": "English", "title": "Preparación para el Reglamento de Ciberresiliencia (CRA) para pequeños fabricantes de software e IoT",
-           "desc": "¿Le aplica el Reglamento de Ciberresiliencia y qué le toca primero? Herramienta orientativa gratuita, kit de US$199–499 e implantación a precio fijo: SBOM firmados, escaneo, CVD, security.txt y simulacro de reporte 24/72 h. No es asesoría legal.",
+    "es": {"path": "/es/cra/", "other": "/cra-readiness/", "ol": "English", "title": "Kit de preparación CRA para software e IoT | Jeiperd",
+           "desc": "¿Le aplica el Reglamento de Ciberresiliencia? Herramienta orientativa gratis, kit de US$199–499 e implantación a precio fijo. Compruebe si le aplica.",
            "skip": "Saltar al contenido", "tag": "N17 · Preparación CRA", "reg": "Reglamento (UE) 2024/2847",
-           "h1": "El reporte del CRA ya rige. Lo demás es preparación.",
-           "hero": "Desde el 11 de septiembre de 2026, quien vende en la UE debe reportar en 24 y 72 horas las vulnerabilidades explotadas activamente, también de productos ya vendidos. Todo lo demás aplica desde el 11 de diciembre de 2027. Ayudo a equipos pequeños de software e IoT que trabajan en español o inglés a prepararse con calma, versión a versión.",
+           "h1": "Kit de preparación para el Reglamento de Ciberresiliencia (CRA) para fabricantes pequeños de software e IoT",
+           "hero": "El reporte del CRA ya rige; lo demás es preparación. Según el Reglamento (UE) 2024/2847, desde el 11 de septiembre de 2026, quien vende en la UE debe reportar en 24 y 72 horas las vulnerabilidades explotadas activamente, también de productos ya vendidos. Todo lo demás aplica desde el 11 de diciembre de 2027. Ayudo a equipos pequeños de software e IoT que trabajan en español o inglés a prepararse con calma, versión a versión.",
            "cta": "¿Le aplica?", "cta2": "Agenda 15 minutos",
            "cal_h": "Dónde estamos", "hoy": "A fecha de", "hitos": [("10 dic 2024", "en vigor"), ("11 sep 2026", "reporte"), ("11 dic 2027", "todo lo demás")],
            "cal_txt": "El reporte aplica desde hace {r} días · faltan {g} días para la aplicación general",
@@ -118,7 +118,7 @@ T = {
            "proof_h": "Prueba: el kit abierto, probado", "proof_l": "Vea el caso PP14",
            "lim_h": "Lo que no hago", "lim": ["Asesoría legal, clasificación del producto ni evaluación de conformidad", "Decir que su producto cumple la ley", "Enviar nada a ENISA ni a un CSIRT en su nombre", "Trabajar en alemán o francés"],
            "docs_h": "Documentos", "blog_l": "Artículo (en inglés): CRA reporting in 24/72 hours for a 5-person dev team",
-           "faq_h": "Preguntas", "faq": [("Somos 4 personas. ¿De verdad es para nosotros?", "Sí: el reporte no tiene exención por tamaño. Según el resumen de la Comisión, a micro y pequeñas empresas no se les puede multar por no cumplir la alerta temprana de 24 h, pero el resto de plazos sí aplica."),
+           "faq_h": "Preguntas", "faq": [("Somos 4 personas. ¿Esto también nos aplica?", "Sí: el reporte no tiene exención por tamaño. Según el resumen de la Comisión, a micro y pequeñas empresas no se les puede multar por no cumplir la alerta temprana de 24 h, pero el resto de plazos sí aplica."),
                                          ("Solo tenemos un SaaS.", "Un SaaS independiente en general no es un producto con elementos digitales. Si su nube es el backend que necesita un dispositivo o una app, puede entrar como tratamiento remoto de datos. Consúltelo con un abogado."),
                                          ("¿Necesita acceso a nuestro código?", "Para el proyecto, lectura del repositorio y permiso para abrir pull requests. Nunca acceso a producción.")],
            "foot": "Jeremy López · Jeiperd Solutions · República Dominicana (UTC-4)", "volver": "Volver a preparación CRA"},
@@ -146,7 +146,7 @@ def calendario(t) -> str:
 <circle cx="{xh:.1f}" cy="50" r="11" class="hoy"/></svg>"""
     hitos = "".join(f"<li><b>{E(a)}</b><span>{E(b)}</span></li>" for a, b in t["hitos"])
     return f"""<h2 class="cal-h">{t['cal_h']}</h2>{svg}<ol class="hitos">{hitos}</ol>
-<p class="cal-txt"><span class="punto" aria-hidden="true"></span> {t['hoy']}: {HOY.isoformat()} · {E(t['cal_txt'].format(r=(HOY - REPORTE).days, g=(GENERAL - HOY).days))}</p>"""
+<p class="cal-txt">{t['hoy']}: {HOY.isoformat()} · {E(t['cal_txt'].format(r=(HOY - REPORTE).days, g=(GENERAL - HOY).days))}</p>"""
 
 
 def herramienta(t) -> str:
@@ -157,7 +157,7 @@ def herramienta(t) -> str:
               ("en_mercado", sino("en_mercado")), ("sbom", sino("sbom", "no")), ("contacto", sino("contacto", "no")), ("proceso", sino("proceso", "no")), ("ci", sino("ci")),
               ("productos", f'<input id="f-productos" name="productos" type="number" min="1" max="50" value="1" inputmode="numeric" data-etiqueta="{E(t["f"]["productos"])}">')]
     form = "".join(f'<div class="campo"><label for="f-{n}">{E(t["f"][n])}</label>{w}</div>' for n, w in campos)
-    return f"""<div class="tool"><form id="aplica" class="form-tool">{form}<button class="cta" type="submit">{t['btn']}</button></form>
+    return f"""<div class="tool"><form id="aplica" class="form-tool">{form}<button class="boton2" type="submit">{t['btn']}</button></form>
 <div class="tool-out" aria-live="polite"><p class="out-l">{t['out_v']}</p><p id="r-veredicto" class="veredicto">—</p><p class="out-l">{t['out_m']}</p><p id="r-motivos"></p>
 <p class="out-l">{t['out_p']}</p><ol id="r-prioridades" class="prio"></ol><p class="out-l">{t['out_o']}</p><p id="r-oferta"></p><p id="r-dias" class="dias"></p></div></div>
 <script type="application/json" id="datos-aplica">{json.dumps(t['tx'], ensure_ascii=False).replace("</", "<\\/")}</script>"""
@@ -195,15 +195,15 @@ def page(lang: str) -> str:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t['skip']}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t['tag']}</span><a href="{t['other']}" hreflang="{otro}" lang="{otro}">{t['ol']}</a></div>
-<div class="hero"><p class="registro">{t['reg']}</p><h1>{E(t['h1'])}</h1><p class="sub">{E(t['hero'])}</p>
-<p class="acciones"><a class="cta" href="#tool">{t['cta']}</a><a class="cta sec" href="{CAL}">{t['cta2']}</a></p>{calendario(t)}</div></header>
+<div class="hero"><h1>{E(t['h1'])}</h1><p class="sub">{E(t['hero'])}</p>
+<p class="acciones"><a class="cta" href="#tool">{t['cta']}</a> <a class="enlace-hero" href="{CAL}">{t['cta2']}</a></p>{calendario(t)}</div></header>
 <main id="main" class="wrap">
 <section id="tool" aria-labelledby="h-tool"><h2 id="h-tool">{t['tool_h']}</h2><p class="lead">{E(t['tool_p'])}</p>{herramienta(t)}</section>
 <section aria-labelledby="h-dates"><h2 id="h-dates">{t['dates_h']}</h2><div class="tabla"><table><thead><tr>{''.join(f'<th scope="col">{h}</th>' for h in t['th'])}</tr></thead><tbody>{fechas}</tbody></table></div></section>
 <section aria-labelledby="h-cover"><h2 id="h-cover">{t['cover_h']}</h2><div class="dos"><div class="caja si-caja"><h3>{t['kit_h']}</h3><ul>{''.join(f'<li>{E(x)}</li>' for x in t['kit'])}</ul></div>
 <div class="caja abogado"><h3>{t['law_h']}</h3><ul>{''.join(f'<li>{E(x)}</li>' for x in t['law'])}</ul></div></div></section>
 <section aria-labelledby="h-offer"><h2 id="h-offer">{t['offer_h']}</h2><div class="planes">{planes}</div><p>{E(t['offer_n'])}</p></section>
-<section aria-labelledby="h-proof"><h2 id="h-proof">{t['proof_h']}</h2>{prueba(lang)}<p><a class="cta" href="{PP14}{'/es/kit-cra/' if es else '/cra-kit/'}">{t['proof_l']}</a> <a href="{BLOG}">{t['blog_l']}</a></p></section>
+<section aria-labelledby="h-proof"><h2 id="h-proof">{t['proof_h']}</h2>{prueba(lang)}<p><a href="{PP14}{'/es/kit-cra/' if es else '/cra-kit/'}">{t['proof_l']}</a> <a href="{BLOG}">{t['blog_l']}</a></p></section>
 <section aria-labelledby="h-lim"><h2 id="h-lim">{t['lim_h']}</h2><ul class="no">{''.join(f'<li>{E(x)}</li>' for x in t['lim'])}</ul></section>
 <section aria-labelledby="h-docs"><h2 id="h-docs">{t['docs_h']}</h2><ul>{docs}</ul></section>
 <section aria-labelledby="h-faq"><h2 id="h-faq">{t['faq_h']}</h2>{faq}</section>
